@@ -6,6 +6,7 @@ A static portfolio for GitHub Pages. It uses HTML, a separate `styles.css` file,
 
 - Update the hero and biography in the sections marked `home` and `about` in `index.html`.
 - Update contact links in the section marked `contact`.
+- Add certificates in the section marked `certificates`; place the image files in `images/` and update each card’s image path and caption.
 - To add a project, copy one `<article class="card">` inside `.project-grid`. Change its title, description, category, tags, images, and link.
 - Categories are `web`, `game`, `data`, `mobile`, and `design`; the buttons above the project cards filter by these values.
 - Change colors, typography, and layout in `styles.css`.

@@ -402,6 +402,45 @@ h1 {
   display: none;
   padding: 20px 0;
 }
+.certificate-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+.certificate-card {
+  min-width: 0;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+  box-shadow: 4px 4px 0 #17171718;
+}
+.certificate-preview {
+  display: block;
+  overflow: hidden;
+  background: #fff;
+  border-bottom: 1px solid var(--ink);
+}
+.certificate-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.25s ease;
+}
+.certificate-preview:hover img {
+  transform: scale(1.025);
+}
+.certificate-caption {
+  padding: 16px 18px 18px;
+}
+.certificate-caption h3 {
+  margin: 0 0 5px;
+  font: 400 26px/1.1 var(--display);
+  text-transform: uppercase;
+}
+.certificate-caption p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -518,6 +557,9 @@ footer {
   }
   .cover.gallery img {
     aspect-ratio: 1 / 1;
+  }
+  .certificate-grid {
+    grid-template-columns: 1fr;
   }
   .skills-grid {
     grid-template-columns: 1fr 1fr;
